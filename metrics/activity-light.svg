@@ -2,7 +2,7 @@
 <title>Monthly activity over the last 12 months: 1.8M lines changed, 6.2k commits, 2.1k pull requests opened.</title>
 <text x="16" y="26" font-size="17" font-weight="600" fill="#1f2328">Monthly activity, last 12 months</text>
 <rect x="714" y="70" width="56" height="468" rx="6" fill="#818b98" fill-opacity="0.12"/>
-<text x="16" y="62" font-size="13" fill="#59636e"><tspan font-weight="600" fill="#1f2328">Lines changed</tspan><tspan dx="8">1.8M total</tspan><tspan dx="16" font-size="12" fill="#818b98" fill-opacity="0.8">┅</tspan><tspan dx="4" font-size="12">total</tspan><tspan dx="16" font-size="12" fill="#1a7f37">━</tspan><tspan dx="4" font-size="12">added 1.3M</tspan><tspan dx="16" font-size="12" fill="#bf3989">━</tspan><tspan dx="4" font-size="12">deleted 469k</tspan></text>
+<text x="16" y="62" font-size="13" fill="#59636e"><tspan font-weight="600" fill="#1f2328">Lines changed</tspan><tspan dx="8">1.8M total</tspan><tspan dx="16" font-size="12" fill="#818b98" fill-opacity="0.8">┅</tspan><tspan dx="4" font-size="12">total</tspan><tspan dx="16" font-size="12" fill="#1a7f37">━</tspan><tspan dx="4" font-size="12">added 1.4M</tspan><tspan dx="16" font-size="12" fill="#bf3989">━</tspan><tspan dx="4" font-size="12">deleted 470k</tspan></text>
 <line x1="52" x2="772" y1="184.5" y2="184.5" stroke="#d1d9e0" stroke-opacity="1"/>
 <text x="44" y="188" font-size="10" text-anchor="end" fill="#59636e">0</text>
 <line x1="52" x2="772" y1="152.5" y2="152.5" stroke="#d1d9e0" stroke-opacity="0.6"/>
@@ -50,19 +50,19 @@
 <text x="742" y="522" font-size="11" text-anchor="middle" fill="#1f2328">Dec</text>
 <text x="742" y="534" font-size="10" text-anchor="middle" fill="#59636e">partial</text>
 <text x="16" y="560" font-size="11" fill="#59636e">Lines exclude merges and commits over 20k changed lines (20 left out). Commits: default + long-lived branches, deduped.</text>
-<text x="16" y="577" font-size="11" fill="#59636e">Includes private contributions (aggregated) · updated 2026-12-10</text>
+<text x="16" y="577" font-size="11" fill="#59636e">Includes private contributions (aggregated) · updated 2026-12-11</text>
 <polyline points="82,166.9 142,170.9 202,150.3 262,162.9 322,180 382,161.9 442,171.7 502,162.5 562,174 622,156.1 682,90.9" fill="none" stroke="#818b98" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" stroke-opacity="0.7"/>
-<polyline points="682,90.9 742,168.9" fill="none" stroke="#818b98" stroke-width="1.5" stroke-dasharray="4 4" stroke-linecap="round" stroke-opacity="0.7"/>
+<polyline points="682,90.9 742,168.2" fill="none" stroke="#818b98" stroke-width="1.5" stroke-dasharray="4 4" stroke-linecap="round" stroke-opacity="0.7"/>
 <polyline points="82,172.9 142,175 202,164.5 262,170.5 322,180.9 382,168.2 442,172.9 502,164.2 562,176.3 622,161.7 682,112.7" fill="none" stroke="#1a7f37" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
-<polyline points="682,112.7 742,172.2" fill="none" stroke="#1a7f37" stroke-width="2" stroke-dasharray="4 4" stroke-linecap="round"/>
+<polyline points="682,112.7 742,171.6" fill="none" stroke="#1a7f37" stroke-width="2" stroke-dasharray="4 4" stroke-linecap="round"/>
 <polyline points="82,178 142,179.9 202,169.8 262,176.4 322,183.1 382,177.7 442,182.8 502,182.2 562,181.7 622,178.3 682,162.2" fill="none" stroke="#bf3989" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
-<polyline points="682,162.2 742,180.7" fill="none" stroke="#bf3989" stroke-width="2" stroke-dasharray="4 4" stroke-linecap="round"/>
+<polyline points="682,162.2 742,180.6" fill="none" stroke="#bf3989" stroke-width="2" stroke-dasharray="4 4" stroke-linecap="round"/>
 <polyline points="82,334.2 142,335 202,327.9 262,335.9 322,335.4 382,329.4 442,336.1 502,336.2 562,334.6 622,303.1 682,252.7" fill="none" stroke="#0969da" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
-<polyline points="682,252.7 742,329.8" fill="none" stroke="#0969da" stroke-width="2" stroke-dasharray="4 4" stroke-linecap="round"/>
+<polyline points="682,252.7 742,328.7" fill="none" stroke="#0969da" stroke-width="2" stroke-dasharray="4 4" stroke-linecap="round"/>
 <polyline points="82,489.4 142,501.6 202,488.2 262,492.4 322,491.9 382,490.8 442,493 502,495 562,495.8 622,460.6 682,414.7" fill="none" stroke="#1a7f37" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
-<polyline points="682,414.7 742,479.2" fill="none" stroke="#1a7f37" stroke-width="2" stroke-dasharray="4 4" stroke-linecap="round"/>
+<polyline points="682,414.7 742,477.5" fill="none" stroke="#1a7f37" stroke-width="2" stroke-dasharray="4 4" stroke-linecap="round"/>
 <polyline points="82,491.2 142,501.8 202,489.4 262,492.6 322,492.2 382,490.9 442,493.2 502,495.2 562,496.4 622,462.4 682,417.8" fill="none" stroke="#8250df" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
-<polyline points="682,417.8 742,482" fill="none" stroke="#8250df" stroke-width="2" stroke-dasharray="4 4" stroke-linecap="round"/>
+<polyline points="682,417.8 742,480.5" fill="none" stroke="#8250df" stroke-width="2" stroke-dasharray="4 4" stroke-linecap="round"/>
 <circle cx="82" cy="172.9" r="4" fill="#1a7f37" stroke="#ffffff" stroke-width="2"/>
 <circle cx="142" cy="175" r="4" fill="#1a7f37" stroke="#ffffff" stroke-width="2"/>
 <circle cx="202" cy="164.5" r="4" fill="#1a7f37" stroke="#ffffff" stroke-width="2"/>
@@ -74,7 +74,7 @@
 <circle cx="562" cy="176.3" r="4" fill="#1a7f37" stroke="#ffffff" stroke-width="2"/>
 <circle cx="622" cy="161.7" r="4" fill="#1a7f37" stroke="#ffffff" stroke-width="2"/>
 <circle cx="682" cy="112.7" r="4" fill="#1a7f37" stroke="#ffffff" stroke-width="2"/>
-<circle cx="742" cy="172.2" r="4" fill="#ffffff" stroke="#1a7f37" stroke-width="2"/>
+<circle cx="742" cy="171.6" r="4" fill="#ffffff" stroke="#1a7f37" stroke-width="2"/>
 <circle cx="82" cy="178" r="4" fill="#bf3989" stroke="#ffffff" stroke-width="2"/>
 <circle cx="142" cy="179.9" r="4" fill="#bf3989" stroke="#ffffff" stroke-width="2"/>
 <circle cx="202" cy="169.8" r="4" fill="#bf3989" stroke="#ffffff" stroke-width="2"/>
@@ -86,7 +86,7 @@
 <circle cx="562" cy="181.7" r="4" fill="#bf3989" stroke="#ffffff" stroke-width="2"/>
 <circle cx="622" cy="178.3" r="4" fill="#bf3989" stroke="#ffffff" stroke-width="2"/>
 <circle cx="682" cy="162.2" r="4" fill="#bf3989" stroke="#ffffff" stroke-width="2"/>
-<circle cx="742" cy="180.7" r="4" fill="#ffffff" stroke="#bf3989" stroke-width="2"/>
+<circle cx="742" cy="180.6" r="4" fill="#ffffff" stroke="#bf3989" stroke-width="2"/>
 <circle cx="82" cy="334.2" r="4" fill="#0969da" stroke="#ffffff" stroke-width="2"/>
 <circle cx="142" cy="335" r="4" fill="#0969da" stroke="#ffffff" stroke-width="2"/>
 <circle cx="202" cy="327.9" r="4" fill="#0969da" stroke="#ffffff" stroke-width="2"/>
@@ -98,7 +98,7 @@
 <circle cx="562" cy="334.6" r="4" fill="#0969da" stroke="#ffffff" stroke-width="2"/>
 <circle cx="622" cy="303.1" r="4" fill="#0969da" stroke="#ffffff" stroke-width="2"/>
 <circle cx="682" cy="252.7" r="4" fill="#0969da" stroke="#ffffff" stroke-width="2"/>
-<circle cx="742" cy="329.8" r="4" fill="#ffffff" stroke="#0969da" stroke-width="2"/>
+<circle cx="742" cy="328.7" r="4" fill="#ffffff" stroke="#0969da" stroke-width="2"/>
 <circle cx="82" cy="489.4" r="4" fill="#1a7f37" stroke="#ffffff" stroke-width="2"/>
 <circle cx="142" cy="501.6" r="4" fill="#1a7f37" stroke="#ffffff" stroke-width="2"/>
 <circle cx="202" cy="488.2" r="4" fill="#1a7f37" stroke="#ffffff" stroke-width="2"/>
@@ -110,7 +110,7 @@
 <circle cx="562" cy="495.8" r="4" fill="#1a7f37" stroke="#ffffff" stroke-width="2"/>
 <circle cx="622" cy="460.6" r="4" fill="#1a7f37" stroke="#ffffff" stroke-width="2"/>
 <circle cx="682" cy="414.7" r="4" fill="#1a7f37" stroke="#ffffff" stroke-width="2"/>
-<circle cx="742" cy="479.2" r="4" fill="#ffffff" stroke="#1a7f37" stroke-width="2"/>
+<circle cx="742" cy="477.5" r="4" fill="#ffffff" stroke="#1a7f37" stroke-width="2"/>
 <circle cx="82" cy="491.2" r="4" fill="#8250df" stroke="#ffffff" stroke-width="2"/>
 <circle cx="142" cy="501.8" r="4" fill="#8250df" stroke="#ffffff" stroke-width="2"/>
 <circle cx="202" cy="489.4" r="4" fill="#8250df" stroke="#ffffff" stroke-width="2"/>
@@ -122,18 +122,18 @@
 <circle cx="562" cy="496.4" r="4" fill="#8250df" stroke="#ffffff" stroke-width="2"/>
 <circle cx="622" cy="462.4" r="4" fill="#8250df" stroke="#ffffff" stroke-width="2"/>
 <circle cx="682" cy="417.8" r="4" fill="#8250df" stroke="#ffffff" stroke-width="2"/>
-<circle cx="742" cy="482" r="4" fill="#ffffff" stroke="#8250df" stroke-width="2"/>
-<text x="766" y="176.2" font-size="11" text-anchor="middle" fill="#1f2328" stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke">73.7k</text>
+<circle cx="742" cy="480.5" r="4" fill="#ffffff" stroke="#8250df" stroke-width="2"/>
+<text x="766" y="175.6" font-size="11" text-anchor="middle" fill="#1f2328" stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke">77.8k</text>
 <text x="682" y="103.7" font-size="11" text-anchor="middle" fill="#1f2328" stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke">446k</text>
 <text x="682" y="181.2" font-size="11" text-anchor="middle" fill="#1f2328" stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke">136k</text>
 <text x="322" y="171.9" font-size="11" text-anchor="middle" fill="#1f2328" stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke">19.3k</text>
 <text x="82" y="163.9" font-size="11" text-anchor="middle" fill="#1f2328" stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke">69.3k</text>
-<text x="742" y="348.8" font-size="11" text-anchor="middle" fill="#1f2328" stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke">371</text>
+<text x="742" y="347.7" font-size="11" text-anchor="middle" fill="#1f2328" stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke">399</text>
 <text x="682" y="243.7" font-size="11" text-anchor="middle" fill="#1f2328" stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke">2.4k</text>
 <text x="502" y="327.2" font-size="11" text-anchor="middle" fill="#1f2328" stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke">204</text>
 <text x="82" y="325.2" font-size="11" text-anchor="middle" fill="#1f2328" stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke">256</text>
-<text x="742" y="498.2" font-size="11" text-anchor="middle" fill="#1f2328" stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke">207</text>
-<text x="759.6" y="486" font-size="11" text-anchor="middle" fill="#1f2328" stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke">183</text>
+<text x="742" y="496.5" font-size="11" text-anchor="middle" fill="#1f2328" stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke">221</text>
+<text x="759.6" y="484.5" font-size="11" text-anchor="middle" fill="#1f2328" stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke">196</text>
 <text x="682" y="405.7" font-size="11" text-anchor="middle" fill="#1f2328" stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke">744</text>
 <text x="682" y="445.8" font-size="11" text-anchor="middle" fill="#1f2328" stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke">718</text>
 <text x="142" y="492.6" font-size="11" text-anchor="middle" fill="#1f2328" stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke">20</text>
