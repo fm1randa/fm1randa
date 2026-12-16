@@ -122,28 +122,28 @@
       "mergeCommits": 446,
       "largeCommits": 4,
       "prsOpened": 744,
-      "prsMerged": 718
+      "prsMerged": 719
     },
     {
       "month": "2026-12",
       "partial": true,
-      "commits": 843,
-      "additions": 206409,
-      "deletions": 52561,
-      "mergeCommits": 267,
+      "commits": 929,
+      "additions": 214537,
+      "deletions": 54659,
+      "mergeCommits": 283,
       "largeCommits": 2,
-      "prsOpened": 356,
-      "prsMerged": 322
+      "prsOpened": 371,
+      "prsMerged": 341
     }
   ],
   "totals": {
-    "commits": 6663,
-    "additions": 1482612,
-    "deletions": 501457,
-    "linesChanged": 1984069,
-    "mergeCommits": 1208,
+    "commits": 6749,
+    "additions": 1490740,
+    "deletions": 503555,
+    "linesChanged": 1994295,
+    "mergeCommits": 1224,
     "largeCommits": 21,
-    "prsOpened": 2279,
-    "prsMerged": 2163
+    "prsOpened": 2294,
+    "prsMerged": 2183
   }
 }
