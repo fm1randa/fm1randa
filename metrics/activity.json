@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "timeZone": "America/Sao_Paulo",
   "maxLinesPerCommit": 20000,
   "months": [
@@ -127,23 +127,23 @@
     {
       "month": "2026-12",
       "partial": true,
-      "commits": 1710,
-      "additions": 430418,
-      "deletions": 84997,
-      "mergeCommits": 457,
+      "commits": 1730,
+      "additions": 438269,
+      "deletions": 85709,
+      "mergeCommits": 463,
       "largeCommits": 8,
-      "prsOpened": 840,
-      "prsMerged": 770
+      "prsOpened": 857,
+      "prsMerged": 780
     }
   ],
   "totals": {
-    "commits": 7542,
-    "additions": 1708253,
-    "deletions": 534264,
-    "linesChanged": 2242517,
-    "mergeCommits": 1398,
+    "commits": 7562,
+    "additions": 1716104,
+    "deletions": 534976,
+    "linesChanged": 2251080,
+    "mergeCommits": 1404,
     "largeCommits": 27,
-    "prsOpened": 2763,
-    "prsMerged": 2612
+    "prsOpened": 2780,
+    "prsMerged": 2622
   }
 }
