@@ -1,19 +1,8 @@
 {
-  "updated": "2026-12-31",
+  "updated": "2027-01-01",
   "timeZone": "America/Sao_Paulo",
   "maxLinesPerCommit": 20000,
   "months": [
-    {
-      "month": "2026-01",
-      "partial": false,
-      "commits": 257,
-      "additions": 69269,
-      "deletions": 37463,
-      "mergeCommits": 32,
-      "largeCommits": 2,
-      "prsOpened": 122,
-      "prsMerged": 108
-    },
     {
       "month": "2026-02",
       "partial": false,
@@ -126,24 +115,35 @@
     },
     {
       "month": "2026-12",
-      "partial": true,
-      "commits": 2068,
-      "additions": 521261,
-      "deletions": 95259,
-      "mergeCommits": 539,
+      "partial": false,
+      "commits": 2088,
+      "additions": 524078,
+      "deletions": 96797,
+      "mergeCommits": 541,
       "largeCommits": 8,
-      "prsOpened": 991,
-      "prsMerged": 925
+      "prsOpened": 1007,
+      "prsMerged": 939
+    },
+    {
+      "month": "2027-01",
+      "partial": true,
+      "commits": 8,
+      "additions": 1411,
+      "deletions": 250,
+      "mergeCommits": 1,
+      "largeCommits": 0,
+      "prsOpened": 8,
+      "prsMerged": 5
     }
   ],
   "totals": {
-    "commits": 7906,
-    "additions": 1799631,
-    "deletions": 544581,
-    "linesChanged": 2344212,
-    "mergeCommits": 1480,
-    "largeCommits": 27,
-    "prsOpened": 2914,
-    "prsMerged": 2767
+    "commits": 7677,
+    "additions": 1734590,
+    "deletions": 508906,
+    "linesChanged": 2243496,
+    "mergeCommits": 1451,
+    "largeCommits": 25,
+    "prsOpened": 2816,
+    "prsMerged": 2678
   }
 }
